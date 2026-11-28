@@ -1,0 +1,18 @@
+# vídeos e arquivos pesados ficam fora do git (vão para o Drive)
+*.mp4
+*.mov
+*.MOV
+*.wav
+*.webp
+models/
+projetos/*/bruto/
+projetos/*/quadros/
+projetos/*/cortes/
+projetos/*/saida/
+projetos/teste/
+remotion/node_modules/
+remotion/out/
+remotion/public/cut/
+remotion/public/*.woff2
+node_modules/
+__pycache__/

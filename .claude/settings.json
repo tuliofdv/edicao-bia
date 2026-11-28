@@ -1,0 +1,10 @@
+{
+  "extraKnownMarketplaces": {
+    "motion-graphics-skill": { "source": { "source": "github", "repo": "mattypark/Motion-graphics-skill" } },
+    "remotion": { "source": { "source": "github", "repo": "remotion-dev/claude-code-plugin" } }
+  },
+  "enabledPlugins": {
+    "motion-video-director@motion-graphics-skill": true,
+    "remotion@remotion": true
+  }
+}
