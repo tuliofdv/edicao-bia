@@ -5,7 +5,7 @@ description: Entrevista curta (no celular) antes de cada edição para entender 
 
 # Entrevista de edição — curta, por opções numeradas
 
-Objetivo: entender o suficiente para editar sem voltar a perguntar. Máximo 2 mensagens de perguntas.
+Objetivo: entender o suficiente para editar sem voltar a perguntar. Padrão: **~5 perguntas em 1 mensagem**; só mande a 2ª mensagem se for realmente necessário. Linguagem simples, sem termos técnicos. Nunca invente textos: pergunte.
 Antes de perguntar: transcreva o vídeo e veja o conteúdo. Proponha um padrão com base no que ela falou + `marca/regras.md` e pergunte só o que mudar.
 
 ## Atalho
@@ -15,7 +15,7 @@ Se ela responder "igual ao último" ou "padrão", use as preferências salvas e 
 Mostre 1 linha: "Ouvi o vídeo: é sobre <tema>, <duração bruta>. Minha sugestão: <tipo + estilo>." Depois:
 
 1. **Tipo de vídeo**
-   1 Explicativo (cartões, exemplos na tela) · 2 Trend (só cortes no ritmo, sem cartões) · 3 Só legenda · 4 Falado simples (cortes + legenda + zooms) · 5 Outro: descreva
+   1 Viagem (vários clipes no ritmo + textos de lugar) · 2 Trend (tem referência? manda que eu assisto) · 3 Só cortes + legenda · 4 Explicativo (cartões, 3D) · 5 Outro: descreve
 2. **Estilo visual** (pule se for Trend/Só legenda)
    1 Limpo (só você, plano cheio) · 2 Tela dividida (explicação em cima, você embaixo) · 3 3D imersivo (elementos em volta de você) · 4 Vidro (cartões de vidro) · 5 Igual ao último
 3. **Fundo**
@@ -31,5 +31,6 @@ Mostre 1 linha: "Ouvi o vídeo: é sobre <tema>, <duração bruta>. Minha sugest
 
 ## Regras
 - Trend: pergunte se ela vai pôr a música no Instagram (padrão: sim; você não coloca música). Cortes no ritmo, sem cartões.
-- Nunca mais que 8 perguntas no total. Respostas tipo "1, 3, 2, 1A" bastam.
+- Viagem: pergunte nomes de lugares/datas que devem aparecer (nunca deduza pelo vídeo).
+- Nunca mais que 8 perguntas no total (o normal é 5). Respostas tipo "1, 3, 2, 1A" bastam.
 - Salve tudo em `projetos/<AAAA-MM-DD_nome>/briefing.md` e atualize "Preferências aprendidas" em `marca/regras.md`. Commit + push.

@@ -3,7 +3,7 @@
 > O Claude preenche este arquivo com as respostas da dona da conta e faz commit. Campos `PREENCHER` ainda não foram respondidos.
 
 ## Identidade
-- Nome da marca / pessoa: PREENCHER
+- Nome da marca / pessoa: Bia (PREENCHER o nome da marca, se houver)
 - @ do Instagram: PREENCHER
 - Nicho e público: PREENCHER
 - Idioma: português do Brasil
@@ -33,6 +33,7 @@
 ## Drive
 - Pasta raiz: EDICAO CLAUDE (id: PREENCHER)
 - Video Bruto (id: PREENCHER) — compartilhada como "qualquer pessoa com o link: leitor" (necessário para baixar arquivos > 10 MB)
+- Referencias (id: PREENCHER) — trends para copiar; também compartilhada por link
 - Video Editado (id: PREENCHER)
 
 ## Histórico de edições

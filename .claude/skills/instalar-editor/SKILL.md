@@ -16,10 +16,10 @@ Ela está no celular. Mensagens curtas. Execute, não explique código.
 4. `bash scripts/checar.sh` deve mostrar tudo OK.
 
 ## 2. Google Drive
-1. Procure a pasta `EDICAO CLAUDE` no Drive dela (conector Google Drive). Se não existir, crie: `EDICAO CLAUDE`, e dentro `Video Bruto` e `Video Editado`.
-2. Anote os 3 IDs em `marca/regras.md` (seção Drive).
+1. Procure a pasta `EDICAO CLAUDE` no Drive dela (conector Google Drive). Se não existir, crie: `EDICAO CLAUDE`, e dentro `Video Bruto`, `Referencias` e `Video Editado`.
+2. Anote os IDs em `marca/regras.md` (seção Drive).
 3. Peça a ela UMA vez (o conector só baixa até 10 MB; vídeos de celular são maiores):
-   "No app do Drive: abra EDICAO CLAUDE › toque nos 3 pontinhos de **Video Bruto** › Compartilhar › Acesso geral › **Qualquer pessoa com o link** (Leitor). Me avise quando fizer."
+   "No app do Drive: abra EDICAO CLAUDE › toque nos 3 pontinhos de **Video Bruto** › Compartilhar › Acesso geral › **Qualquer pessoa com o link** (Leitor). Faça o mesmo com **Referencias**. Me avise quando fizer."
    Se ela autorizar, você pode tentar ativar pelo conector (share_file com anyoneWithLink); se for bloqueado, peça para ela fazer.
 4. Teste: crie um Google Doc "teste" em Video Editado (create_file com textContent) e avise que pode apagar.
 5. Explique a ela em 1 linha: o vídeo final chega pelo chat (qualidade máxima); no Drive vai uma prévia leve + mosaico + legenda, porque o conector aceita só ~3 MB por envio.

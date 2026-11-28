@@ -17,14 +17,14 @@ Kit para o Claude Code editar Reels sozinho, na nuvem e pelo celular: baixa o v�
 | Dividido | Explicação em cima (3D), você embaixo |
 | Vidro | Cartões de vidro sobre o ambiente desfocado |
 | Imersivo3D | Palavras girando em volta de você, legenda atrás |
-| Trend | Só cortes no ritmo e zooms (música você põe no Instagram) |
+| Trend | Replica uma trend de referência: cortes no ritmo, textos e zooms (música você põe no Instagram) |
 | SoLegenda | Vídeo original + legenda |
 | Capa | Capa 1080x1920 com título no corte da grade |
 
 ## O que tem aqui
 - `CLAUDE.md`: instruções que o Claude lê sempre
 - `marca/regras.md`: regras e preferências da sua marca (o Claude preenche e vai aprendendo)
-- `.claude/skills/`: `instalar-editor`, `entrevista-edicao`, `editar-video`
+- `.claude/skills/`: `instalar-editor`, `entrevista-edicao`, `editar-video`, `analisar-trend`
 - `.claude/settings.json`: instala os plugins **Motion Video Director** (github.com/mattypark/Motion-graphics-skill) e **Remotion** (github.com/remotion-dev/claude-code-plugin)
 - `scripts/`: instalação, Drive, transcrição local (faster-whisper), cortes, recorte do sujeito (RobustVideoMatting), áudio a -14 LUFS, render e conferência
 - `remotion/`: projeto de vídeo (estilos, cartões, capa); `remotion/src/plano.json` traz um exemplo completo
